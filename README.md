@@ -12,3 +12,4 @@ It demonstrates **Deployment, Service, Ingress, PV/PVC, and HPA**.
    docker build -t <YOUR_DOCKERHUB_USERNAME>/static-website:1.0 .
    docker push <YOUR_DOCKERHUB_USERNAME>/static-website:1.0
 # k8s-movie-website-
+# k8s-movie-website
