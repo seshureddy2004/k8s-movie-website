@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎬 Movie Explorer</h1>
+    <input type="text" id="searchBox" placeholder="Search for a movie...">
+  </header>
+
+  <main>
+    <section class="carousel-section">
+      <h2>Featured Movies</h2>
+      <div class="carousel" id="movieCarousel"></div>
+    </section>
+
+    <section class="random-section">
+      <button id="randomBtn">🎲 Suggest Random Movie</button>
+    </section>
+  </main>
+
+  <!-- Random movie modal -->
+  <div id="randomMovie" class="modal hidden">
+    <div class="modal-content">
+      <span id="closeBtn">&times;</span>
+      <h2 id="randomTitle"></h2>
+      <img id="randomPoster" alt="Movie Poster">
+      <p id="randomDesc"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

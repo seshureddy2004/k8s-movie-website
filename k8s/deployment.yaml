@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: movie-website
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: movie-website
+  template:
+    metadata:
+      labels:
+        app: movie-website
+    spec:
+      containers:
+      - name: nginx
+        image: seshureddy123/movie-website:2.0
+   # Your Docker Hub image
+        ports:
+        - containerPort: 80
+        readinessProbe:
+          httpGet:
+            path: /
+            port: 80
+          initialDelaySeconds: 5
+          periodSeconds: 5
+        livenessProbe:
+          httpGet:
+            path: /
+            port: 80
+          initialDelaySeconds: 15
+          periodSeconds: 20
